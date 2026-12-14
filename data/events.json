@@ -29911,6 +29911,16 @@
   },
   {
     "d": "2026-11-06",
+    "start": "10:00",
+    "end": "11:30",
+    "co": "“锦绣天府 安逸四川”知名高校四川 人才活动季暨“蓉漂人才荟”同济大学专场活动",
+    "venue": "四平校区-衷和楼一楼大厅",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=f015bf5a-abc6-11e6-90a1-b7a4b1c3ffc5;xjhbh=5FE7CDA054945E0BE0631F84A8C0122F#/xjhxq"
+  },
+  {
+    "d": "2026-11-06",
     "start": "12:30",
     "end": "14:30",
     "co": "江苏泰州日活动",
@@ -32241,6 +32251,16 @@
   },
   {
     "d": "2026-12-09",
+    "start": "10:00",
+    "end": "11:30",
+    "co": "盐城市人才招引文旅集市",
+    "venue": "四平校区-经纬楼下沉式广场",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=7y2jgu3y-o9cx-84k3-4xla-q9l7kv0z20z6;xjhbh=61C55EFDDDA91151E0632084A8C024E5#/xjhxq"
+  },
+  {
+    "d": "2026-12-09",
     "start": "14:00",
     "end": "",
     "co": "山东铁路投资控股集团有限公司宣讲会",
@@ -32362,6 +32382,16 @@
   {
     "d": "2026-12-10",
     "start": "15:00",
+    "end": "",
+    "co": "东海基金管理有限责任公司校园空中宣讲会",
+    "venue": "线上",
+    "school": "上海财经大学",
+    "type": "宣讲会",
+    "link": "https://career.sufe.edu.cn/career/xjhxx/view/269099339576643584"
+  },
+  {
+    "d": "2026-12-10",
+    "start": "15:00",
     "end": "17:00",
     "co": "华峰华锦27届管培生现场招聘会",
     "venue": "松1教234",
@@ -32378,6 +32408,16 @@
     "school": "东华大学",
     "type": "宣讲会",
     "link": "https://ejob.dhu.edu.cn/page/preaching.html?wid=2f18add8c54e472f84fdc823fddf610e"
+  },
+  {
+    "d": "2026-12-10",
+    "start": "19:00",
+    "end": "",
+    "co": "福田区外国语学校宣讲会2027宣讲会",
+    "venue": "闵行校区 闵一教H101(84人|多媒体教室)",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/270849124700655616"
   },
   {
     "d": "2026-12-11",
@@ -32408,6 +32448,16 @@
     "school": "华东师范大学",
     "type": "宣讲会",
     "link": "https://career.ecnu.edu.cn/career/xjhxx/view/270128036232433664"
+  },
+  {
+    "d": "2026-12-11",
+    "start": "14:00",
+    "end": "15:00",
+    "co": "上海市城市规划设计研究院校园招聘会",
+    "venue": "杨浦校区行政中心9楼六号会议室",
+    "school": "上海电力大学",
+    "type": "招聘会",
+    "link": "https://career.shiep.edu.cn/teachin/view/id/110750"
   },
   {
     "d": "2026-12-11",
@@ -32460,14 +32510,24 @@
     "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=1b39f88850f04cc586ec6617e74cab11;xjhbh=11a966d328b04299bfc0138e91a09451#/xjhxq"
   },
   {
+    "d": "2026-12-14",
+    "start": "15:00",
+    "end": "",
+    "co": "武汉大学2027年学生辅导员和专职管理人员招聘启事",
+    "venue": "学生中心C204多功能厅",
+    "school": "上海交通大学",
+    "type": "宣讲会",
+    "link": "https://www.job.sjtu.edu.cn/career/xjhxx/view/270841002661646336"
+  },
+  {
     "d": "2026-12-15",
     "start": "10:00",
     "end": "",
-    "co": "郑州航空港经济综合实验区2026届公费师范生转向招聘宣讲会",
-    "venue": "闵一教110(180人）",
+    "co": "郑州航空港经济综合实验区2027届国家公费师范生专项招聘宣讲会",
+    "venue": "12.15闵行校区 闵四教414(153人|多媒体教室),闵行校区 闵四教H401(42人|多媒体教室) 12.16闵行校区 闵四教403(24人|研讨型教室),闵行校区 闵四教406(30人|研讨型教室),闵行校区 闵四教407(24人|研讨型教室),闵行校区 闵四教410(24人|研讨型教室),闵行校区 闵四教408(24人|研讨型教室),闵行校区 闵四教412(36人|研讨型教室),闵行校区 闵四教405(24人|研讨型教室),闵行校区 闵四教H401(42人|多媒体教室)",
     "school": "华东师范大学",
     "type": "宣讲会",
-    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/268828154083282944"
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/270481702030282752"
   },
   {
     "d": "2026-12-15",
@@ -32478,6 +32538,16 @@
     "school": "同济大学",
     "type": "宣讲会",
     "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=24929;xjhbh=611626D005F40ECFE0631F84A8C0F97E#/xjhxq"
+  },
+  {
+    "d": "2026-12-16",
+    "start": "10:00",
+    "end": "",
+    "co": "东莞外国语学校校园宣讲会",
+    "venue": "闵行校区 闵二教105(180人|阶梯多媒体教室)",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/271581318599544832"
   },
   {
     "d": "2026-12-16",
@@ -32508,5 +32578,125 @@
     "school": "上海交通大学",
     "type": "宣讲会",
     "link": "https://www.job.sjtu.edu.cn/career/xjhxx/view/269131181474320384"
+  },
+  {
+    "d": "2026-12-17",
+    "start": "14:00",
+    "end": "16:00",
+    "co": "上海华谊集团股份有限公司",
+    "venue": "杨浦-行政中心9楼1号会议室",
+    "school": "上海电力大学",
+    "type": "宣讲会",
+    "link": "https://career.shiep.edu.cn/teachin/view/id/110749"
+  },
+  {
+    "d": "2026-12-18",
+    "start": "09:30",
+    "end": "10:30",
+    "co": "中共陕西省委组织部",
+    "venue": "四平校区-经纬楼一楼多功能厅",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=de9f92f5-d321-11e6-85a6-fb4fdb0baf27;xjhbh=621B7DCDF2EF0A53E0632084A8C0B0D3#/xjhxq"
+  },
+  {
+    "d": "2026-12-18",
+    "start": "14:00",
+    "end": "",
+    "co": "中国航信2027届校园招聘宣讲会",
+    "venue": "（普陀）田家炳教书院105",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/271681069324046336"
+  },
+  {
+    "d": "2026-12-18",
+    "start": "15:00",
+    "end": "",
+    "co": "2027年度陕西省选调生招录政策宣讲会（华东师范大学专场）",
+    "venue": "闵行校区学生之家A205",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/270264872720273408"
+  },
+  {
+    "d": "2026-12-18",
+    "start": "18:00",
+    "end": "20:00",
+    "co": "香港中文大学人文社科学院“当代中国研究”硕士项目介绍会",
+    "venue": "华东师范大学闵行校区人文楼5303室",
+    "school": "华东师范大学",
+    "type": "招聘会",
+    "link": "https://career.ecnu.edu.cn/career/zphxx/view/271657535889608704"
+  },
+  {
+    "d": "2026-12-21",
+    "start": "14:00",
+    "end": "16:00",
+    "co": "研后专场招聘宣讲",
+    "venue": "线上",
+    "school": "上海外国语大学",
+    "type": "宣讲会",
+    "link": "https://career.shisu.edu.cn/preaching.html?wid=26121114524485210723"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "14:00",
+    "end": "16:00",
+    "co": "研后专场补录宣讲",
+    "venue": "线上",
+    "school": "上海外国语大学",
+    "type": "宣讲会",
+    "link": "https://career.shisu.edu.cn/preaching.html?wid=26121114571341110887"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "18:00",
+    "end": "20:30",
+    "co": "学而思&东华大学松江校区秋招研后宣讲会",
+    "venue": "松1109",
+    "school": "东华大学",
+    "type": "宣讲会",
+    "link": "https://ejob.dhu.edu.cn/page/preaching.html?wid=cbadbcbe6af54c2fa9d2784dd1f4e317"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "10:00",
+    "end": "",
+    "co": "上海闵行区艾加进修学校校园宣讲会",
+    "venue": "闵行校区 闵一教206(278人|阶梯报告厅)",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/271230704518565888"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "14:00",
+    "end": "17:00",
+    "co": "同济大学学生就业指导中心",
+    "venue": "四平校区-大学生活动中心2号楼1楼会议室",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=90d78e2cce8548339766dd8ec6a30b19;xjhbh=625373B740B87831E0631F84A8C07214#/xjhxq"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "18:00",
+    "end": "",
+    "co": "杭州维学新知网络科技有限公司校园宣讲会",
+    "venue": "普陀校区 文史楼110(32人|研讨型教室)",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/271577656712105984"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "10:00",
+    "end": "11:30",
+    "co": "四川省宜宾普什集团有限公司",
+    "venue": "嘉定校区-济人楼310",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=cb55b2ff-8d06-11e6-a7a9-95ef816d9062;xjhbh=0b1c8b9456e04976a964a6699d208cd2#/xjhxq"
   }
 ]
