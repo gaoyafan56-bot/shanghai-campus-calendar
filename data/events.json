@@ -28943,6 +28943,16 @@
     "d": "2026-11-02",
     "start": "18:00",
     "end": "",
+    "co": "武汉东湖新技术开发区管理委员会宣讲会",
+    "venue": "学生中心C202多功能厅",
+    "school": "上海交通大学",
+    "type": "宣讲会",
+    "link": "https://www.job.sjtu.edu.cn/career/xjhxx/view/252486347640672256"
+  },
+  {
+    "d": "2026-11-02",
+    "start": "18:00",
+    "end": "",
     "co": "江苏先声药业有限公司宣讲会",
     "venue": "学生中心C204多功能厅",
     "school": "上海交通大学",
@@ -32242,6 +32252,16 @@
   {
     "d": "2026-12-09",
     "start": "10:00",
+    "end": "12:00",
+    "co": "沪联金融科技（上海）有限公司宣讲会",
+    "venue": "大学生俱乐部青春苑",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24354"
+  },
+  {
+    "d": "2026-12-09",
+    "start": "10:00",
     "end": "11:30",
     "co": "中国共产党云梦县委员会组织部",
     "venue": "四平校区-大学生活动中心2号楼1楼会议室",
@@ -32338,6 +32358,16 @@
     "school": "同济大学",
     "type": "宣讲会",
     "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=6E930DBFDCCE1AEAE0532084A8C0FE93;xjhbh=5ECF392E5A8339F8E0631F84A8C0E648#/xjhxq"
+  },
+  {
+    "d": "2026-12-10",
+    "start": "09:00",
+    "end": "11:00",
+    "co": "华峰华锦有限公司宣讲会",
+    "venue": "大学生俱乐部青春苑",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24352"
   },
   {
     "d": "2026-12-10",
@@ -32590,6 +32620,16 @@
     "link": "https://career.shiep.edu.cn/teachin/view/id/110749"
   },
   {
+    "d": "2026-12-17",
+    "start": "15:00",
+    "end": "18:00",
+    "co": "大连新东方培训学校有限公司宣讲会",
+    "venue": "线上",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24357"
+  },
+  {
     "d": "2026-12-18",
     "start": "09:30",
     "end": "10:30",
@@ -32608,6 +32648,16 @@
     "school": "华东师范大学",
     "type": "宣讲会",
     "link": "https://career.ecnu.edu.cn/career/xjhxx/view/271681069324046336"
+  },
+  {
+    "d": "2026-12-18",
+    "start": "14:30",
+    "end": "16:30",
+    "co": "晓禾教育科技（武汉）有限公司",
+    "venue": "见详情页面",
+    "school": "同济大学",
+    "type": "招聘会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=1b39f88850f04cc586ec6617e74cab11;xjhbh=891423df127a483399d49d83ae6533b4#/xjhxq"
   },
   {
     "d": "2026-12-18",
@@ -32640,6 +32690,36 @@
     "link": "https://career.shisu.edu.cn/preaching.html?wid=26121114524485210723"
   },
   {
+    "d": "2026-12-22",
+    "start": "09:30",
+    "end": "11:30",
+    "co": "聚材东华，职启唯彩｜Better Chemicals, Better Life，共赴纺织新征程",
+    "venue": "松1110",
+    "school": "东华大学",
+    "type": "宣讲会",
+    "link": "https://ejob.dhu.edu.cn/page/preaching.html?wid=987632efedb84da7bf603fe7299333e3"
+  },
+  {
+    "d": "2026-12-22",
+    "start": "14:00",
+    "end": "",
+    "co": "上海票据交易所2027年度校园招聘宣讲会",
+    "venue": "大学生活动中心A205",
+    "school": "上海财经大学",
+    "type": "宣讲会",
+    "link": "https://career.sufe.edu.cn/career/xjhxx/view/273448585247461376"
+  },
+  {
+    "d": "2026-12-22",
+    "start": "18:00",
+    "end": "19:30",
+    "co": "好未来培训学校（上海）有限公司",
+    "venue": "宝山校区A109 A110(面试）",
+    "school": "上海大学",
+    "type": "宣讲会",
+    "link": "https://job.shu.edu.cn/home/recruit-info/xjh-list"
+  },
+  {
     "d": "2026-12-23",
     "start": "14:00",
     "end": "16:00",
@@ -32648,6 +32728,66 @@
     "school": "上海外国语大学",
     "type": "宣讲会",
     "link": "https://career.shisu.edu.cn/preaching.html?wid=26121114571341110887"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "14:00",
+    "end": "",
+    "co": "中国航信2027届校园招聘宣讲会",
+    "venue": "普陀校区 文附楼225(50人|专用教室)",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/273405442737180672"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "14:00",
+    "end": "16:00",
+    "co": "平安国际融资租赁有限公司宣讲会",
+    "venue": "研究生楼305",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24356"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "14:30",
+    "end": "16:30",
+    "co": "上海复树培训学校有限公司",
+    "venue": "四平校区-大学生活动中心2号楼1楼会议室",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=402803862709271e01272d2856d0001f;xjhbh=9fb4d4553cb847c8a3a316431ffd1139#/xjhxq"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "15:00",
+    "end": "17:00",
+    "co": "上海我们方田科技有限公司宣讲会",
+    "venue": "研究生楼503",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24355"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "17:00",
+    "end": "",
+    "co": "北京平行线根源教育科技有限公司校园空中宣讲会",
+    "venue": "线上",
+    "school": "上海交通大学",
+    "type": "宣讲会",
+    "link": "https://www.job.sjtu.edu.cn/career/xjhxx/view/273548643401863168"
+  },
+  {
+    "d": "2026-12-23",
+    "start": "17:00",
+    "end": "17:00",
+    "co": "康龙化成2027届合成岗位专场【空中宣讲会】",
+    "venue": "线上",
+    "school": "东华大学",
+    "type": "宣讲会",
+    "link": "https://ejob.dhu.edu.cn/page/preaching.html?wid=3abc88e857a84879ae5dd8023d8046c5"
   },
   {
     "d": "2026-12-23",
@@ -32671,6 +32811,26 @@
   },
   {
     "d": "2026-12-24",
+    "start": "10:00",
+    "end": "",
+    "co": "罗田县教育系统面向普通高校公开招聘教师 校园宣讲会",
+    "venue": "普陀校区 文史楼107(121人|多媒体教室)",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/273422150495506432"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "13:30",
+    "end": "16:30",
+    "co": "华东师范大学冬季“暖心行动”系列招聘活动（教育行业专场）",
+    "venue": "华东师范大学普陀校区体育馆（中山北路3663号）",
+    "school": "华东师范大学",
+    "type": "招聘会",
+    "link": "https://career.ecnu.edu.cn/career/zphxx/view/274863983226392576"
+  },
+  {
+    "d": "2026-12-24",
     "start": "14:00",
     "end": "17:00",
     "co": "同济大学学生就业指导中心",
@@ -32678,6 +32838,36 @@
     "school": "同济大学",
     "type": "宣讲会",
     "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=90d78e2cce8548339766dd8ec6a30b19;xjhbh=625373B740B87831E0631F84A8C07214#/xjhxq"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "14:30",
+    "end": "16:30",
+    "co": "上海复树培训学校有限公司",
+    "venue": "嘉定校区-济人楼310",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=402803862709271e01272d2856d0001f;xjhbh=5ef150c9d8cf4e51b0bbbabda76394d7#/xjhxq"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "14:30",
+    "end": "16:30",
+    "co": "晓禾教育科技（武汉）有限公司",
+    "venue": "见详情页面",
+    "school": "同济大学",
+    "type": "招聘会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=1b39f88850f04cc586ec6617e74cab11;xjhbh=24f7d96619ab423dbf15817820dc6aa5#/xjhxq"
+  },
+  {
+    "d": "2026-12-24",
+    "start": "15:00",
+    "end": "16:00",
+    "co": "晓禾教育科技（武汉）有限公司宣讲会",
+    "venue": "线上",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24359"
   },
   {
     "d": "2026-12-24",
@@ -32698,5 +32888,115 @@
     "school": "同济大学",
     "type": "宣讲会",
     "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=cb55b2ff-8d06-11e6-a7a9-95ef816d9062;xjhbh=0b1c8b9456e04976a964a6699d208cd2#/xjhxq"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "14:30",
+    "end": "16:30",
+    "co": "南京新东方文化艺术发展有限公司",
+    "venue": "见详情页面",
+    "school": "同济大学",
+    "type": "招聘会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=9c55c3b34f614309af1125b2f3c1f6c0;xjhbh=87d8773b74354055bb1685c8cd29cd47#/xjhxq"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "15:00",
+    "end": "",
+    "co": "新东方江苏省域27届校招研后空宣",
+    "venue": "线上",
+    "school": "上海交通大学",
+    "type": "宣讲会",
+    "link": "https://www.job.sjtu.edu.cn/career/xjhxx/view/273850545641492480"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "15:00",
+    "end": "16:00",
+    "co": "新东方江苏省域27届校招研后空宣",
+    "venue": "松江校区",
+    "school": "上海外国语大学",
+    "type": "宣讲会",
+    "link": "https://career.shisu.edu.cn/preaching.html?wid=26121809500462517550"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "15:00",
+    "end": "15:45",
+    "co": "晓禾教育27届秋季校园招聘-空中宣讲会",
+    "venue": "线上",
+    "school": "上海外国语大学",
+    "type": "宣讲会",
+    "link": "https://career.shisu.edu.cn/preaching.html?wid=26121410520339510233"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "15:00",
+    "end": "16:00",
+    "co": "新东方江苏省域27届校招研后空宣",
+    "venue": "https://mp.weixin.qq.com/s/nBox0iuNHHYLUF_mG_yUZg",
+    "school": "东华大学",
+    "type": "宣讲会",
+    "link": "https://ejob.dhu.edu.cn/page/preaching.html?wid=ecd51ced8d464ff28f97663057bbc6d5"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "15:00",
+    "end": "",
+    "co": "新东方江苏省域27届校招研后空宣",
+    "venue": "线上",
+    "school": "华东师范大学",
+    "type": "宣讲会",
+    "link": "https://career.ecnu.edu.cn/career/xjhxx/view/274142611852365824"
+  },
+  {
+    "d": "2026-12-25",
+    "start": "15:00",
+    "end": "16:00",
+    "co": "南京新东方文化艺术发展有限公司宣讲会",
+    "venue": "线上",
+    "school": "华东理工大学",
+    "type": "宣讲会",
+    "link": "https://career.ecust.edu.cn/student/RecruitmentDetail.aspx?id=24358"
+  },
+  {
+    "d": "2026-12-28",
+    "start": "14:00",
+    "end": "17:00",
+    "co": "上海圣工实业国际业务销售管培生宣讲会",
+    "venue": "松2101",
+    "school": "东华大学",
+    "type": "宣讲会",
+    "link": "https://ejob.dhu.edu.cn/page/preaching.html?wid=9cf23d45b63e478f90f9501f63d7b2e1"
+  },
+  {
+    "d": "2026-12-28",
+    "start": "18:00",
+    "end": "20:00",
+    "co": "南京途善久文化传播有限公司",
+    "venue": "见详情页面",
+    "school": "同济大学",
+    "type": "招聘会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=0a0f549e-b875-11e6-b6f2-213de01808fa;xjhbh=3bb1552c28014e1ab6c1df30a2f8e42f#/xjhxq"
+  },
+  {
+    "d": "2026-12-28",
+    "start": "18:00",
+    "end": "20:00",
+    "co": "那游科技服务（上海）有限公司",
+    "venue": "四平校区-经纬楼一楼多功能厅",
+    "school": "同济大学",
+    "type": "宣讲会",
+    "link": "https://tjjyzx.tongji.edu.cn/jyfw/sys/jypubapp/*default/index.do?type=xjhxq;dwdm=846db6e6b2334d6bab8a44c6103f2a4c;xjhbh=10dc367ceddb4220891b437fa0e45b44#/xjhxq"
+  },
+  {
+    "d": "2026-12-29",
+    "start": "18:00",
+    "end": "20:00",
+    "co": "上海学而思2027秋招补录专场",
+    "venue": "松江校区",
+    "school": "上海外国语大学",
+    "type": "宣讲会",
+    "link": "https://career.shisu.edu.cn/preaching.html?wid=26121519434259914979"
   }
 ]

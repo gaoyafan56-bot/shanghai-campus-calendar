@@ -1,13 +1,12 @@
 {
-  "checked_at": "2026-12-14T21:14:50.468327+08:00",
-  "before": 3251,
-  "after": 3270,
+  "checked_at": "2026-12-21T12:47:06.196564+08:00",
+  "before": 3270,
+  "after": 3300,
   "current_month": "2026-12",
-  "current_month_before": 56,
-  "current_month_after": 74,
-  "retired_future_count": 1,
+  "current_month_before": 74,
+  "current_month_after": 103,
+  "retired_future_count": 0,
   "failed": [
-    "华东理工大学",
     "华东政法大学"
   ]
 }
